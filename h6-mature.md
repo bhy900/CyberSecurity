@@ -81,10 +81,58 @@ Maturity comment
 * The assessment is repeated every year to measure progress.
 * Management uses the report to decide what security areas need more work and resources.
 
-# c) Competition.
+# c) Competition
+
+### Alternatives to Kybermittari
+1. NIST Cybersecurity Framework (NIST CSF)
+
+Benefits:
+* Widely used around the world
+* Flexible and works for organizations of different sizes
+* Helps identify, protect, detect, respond, and recover from cyber threats
+
+Downsides:
+* Does not give a detailed maturity score by itself
+* Can feel broad and require extra work to turn into concrete actions
+
+2. CIS Controls
+
+Benefits:
+* Very practical and action-oriented
+* Gives a prioritized list of security controls
+* Easier to start with than some larger frameworks
+
+Downsides:
+* Focuses more on security controls than overall maturity
+* May not provide as much management-level reporting as Kybermittari
+
+3. Cybersecurity Capability Maturity Model (C2M2)
+
+Benefits:
+* Uses a maturity model similar to Kybermittari
+* Helps organizations measure current capabilities and plan improvements
+* Includes self-assessment tools and reports
+
+Downsides:
+* Can take more time and effort to complete
+* Originally developed for the energy sector, although it can be used elsewhere
+
+### My opinion as a student
+* CIS Controls is probably the easiest option if an organization wants quick and practical improvements
+* NIST CSF is good for overall cybersecurity management
+* C2M2 is the closest competitor to Kybermittari because both focus strongly on measuring cybersecurity maturity
+
+
 
 # Sources
 
-Karvinen, T. 2023. Cyber Security. Read: 30.11.2026. Available: [https://terokarvinen.com/cyber-security/]
+Karvinen, T. 2023. Cyber Security. Available at: [https://terokarvinen.com/cyber-security/. Accessed 30.11.2026]
 
-Traficom. Kybermittari. Read 30.11.2026. Available: [https://www.kyberturvallisuuskeskus.fi/fi/organisaatioiden-tietoturva/kybermittari]
+Traficom. Kybermittari. Available at: [https://www.kyberturvallisuuskeskus.fi/fi/organisaatioiden-tietoturva/kybermittari. Accessed 30.11.2026]
+
+National Institute of Standards and Technology (NIST) 2024. The NIST Cybersecurity Framework (CSF) 2.0. Available at: [https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20. Accessed: 30.11.2026]
+
+Center for Internet Security (CIS) 2026. CIS Critical Security Controls. Available at: [https://www.cisecurity.org/controls. Accessed: 30.11.2026]
+
+U.S. Department of Energy 2026. Cybersecurity Capability Maturity Model (C2M2). Available at: [https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2. Accessed: 30.11.2026]
+
