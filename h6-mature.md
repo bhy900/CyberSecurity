@@ -138,4 +138,4 @@ U.S. Department of Energy 2026. Cybersecurity Capability Maturity Model (C2M2). 
 
 
 # [AI usage]
-AI was used only to find additional material n the subject. AI was also used to only skecth up a make belief scenario. 
+AI was used to find additional additional material. AI was also used to sketch up a make belief scenario story and people. 
