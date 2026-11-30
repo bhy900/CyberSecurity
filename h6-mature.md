@@ -67,7 +67,19 @@ Maturity comment
 
 
 
-# b) Sucks or succeeds.
+# b) Sucks or succeeds
+
+### How Kybermittari could be really useless
+* People answer the questions quickly without checking the real situation.
+* The assessment is done once and nobody follows up on the results.
+* Management ignores the report and no improvements are made.
+* Different people guess the answers instead of using facts.
+
+### How Kybermittari could be really useful
+* The right people from IT, management, HR, and business take part in the assessment.
+* The results are used to create real improvement plans.
+* The assessment is repeated every year to measure progress.
+* Management uses the report to decide what security areas need more work and resources.
 
 # c) Competition.
 
