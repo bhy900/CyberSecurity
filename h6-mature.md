@@ -15,6 +15,11 @@
 * Results are shown for all 11 cybersecurity domains using levels 0-3
 * The report helps cybersecurity and risk management staff understand the current situation and plan future improvements
 
+## Brief summary on the Excel -tool
+* Kybermittarin arviointityökalu_v2.1_20230829 is a cybersecurity self-assessment tool for organizations
+* It helps measure cybersecurity maturity in areas like risk management, access control, incident response, and security architecture
+* The tool calculates maturity levels (0-3) and creates reports that show strengths and areas for improvement
+
 # a) Make-belief analysis
 
 # b) Sucks or succeeds.
