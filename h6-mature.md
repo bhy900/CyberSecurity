@@ -84,7 +84,7 @@ Maturity comment
 # c) Competition
 
 ### Alternatives to Kybermittari
-1. NIST Cybersecurity Framework (NIST CSF)
+**1. NIST Cybersecurity Framework (NIST CSF)**
 
 Benefits:
 * Widely used around the world
@@ -95,7 +95,7 @@ Downsides:
 * Does not give a detailed maturity score by itself
 * Can feel broad and require extra work to turn into concrete actions
 
-2. CIS Controls
+**2. CIS Controls**
 
 Benefits:
 * Very practical and action-oriented
@@ -106,7 +106,7 @@ Downsides:
 * Focuses more on security controls than overall maturity
 * May not provide as much management-level reporting as Kybermittari
 
-3. Cybersecurity Capability Maturity Model (C2M2)
+**3. Cybersecurity Capability Maturity Model (C2M2)**
 
 Benefits:
 * Uses a maturity model similar to Kybermittari
@@ -136,3 +136,6 @@ Center for Internet Security (CIS) 2026. CIS Critical Security Controls. Availab
 
 U.S. Department of Energy 2026. Cybersecurity Capability Maturity Model (C2M2). Available at: [https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2. Accessed: 30.11.2026]
 
+
+# [AI usage]
+AI was used only to find additional material n the subject. AI was also used to only skecth up a make belief scenario. 
