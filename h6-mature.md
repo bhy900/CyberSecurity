@@ -22,6 +22,56 @@
 
 # a) Make-belief analysis
 
+The team used the Kybermittarin arviointityökalu_v2.1_20230829 assessment tool and discussed a few Cybermeter subpoints from the ACCESS domain.
+
+Participants
+
+Mikko - IT Manager
+Laura - HR Manager
+Janne - Cybersecurity Specialist
+Sari - Business Manager
+Discussion
+
+Janne: "Let's look at ACCESS-2d and ACCESS-2e. These are about managing user access and making sure people only have the rights they need."
+
+Mikko: "We remove access when employees leave, but sometimes it takes a few days. I think we are doing okay, but not perfectly."
+
+Laura: "HR informs IT when someone leaves, but we don't have an automatic process. That could be improved."
+
+Sari: "From a business view, the process works, but there is room for improvement. We should make it faster and more consistent."
+
+Janne: "I agree. I would rate ACCESS-2d at Maturity Level 2. The process exists, but it is not fully automated."
+
+The team then discussed ACCESS-2e.
+
+Mikko: "Most employees only have the access they need."
+
+Laura: "Managers review user rights occasionally, but not on a fixed schedule."
+
+Janne: "Since reviews happen but are not always regular, I would also rate ACCESS-2e at Level 2."
+
+Sari: "That sounds reasonable. We have good basic controls, but there is still work to do."
+
+Final decision
+ACCESS-2d: Level 2
+ACCESS-2e: Level 2
+Maturity comment
+The organization has basic access management in place.
+User rights are generally controlled, but reviews and removal processes could be more consistent.
+The team felt Level 2 was a fair rating because the processes exist and are used, but they are not yet fully managed or automated.
+
+
+<img width="1432" height="567" alt="kuva" src="https://github.com/user-attachments/assets/f2b80cdd-db73-4076-8a13-9e441b327ecb" />
+
+
+
+
 # b) Sucks or succeeds.
 
 # c) Competition.
+
+# Sources
+
+Karvinen, T. 2023. Cyber Security. Read: 30.11.2026. Available: [https://terokarvinen.com/cyber-security/]
+
+Traficom. Kybermittari. Read 30.11.2026. Available: [https://www.kyberturvallisuuskeskus.fi/fi/organisaatioiden-tietoturva/kybermittari]
