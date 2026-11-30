@@ -1,4 +1,4 @@
-# x) Read and summarize (With some bullet points. No tests on computer required.)
+# x) Read and summarize CyberMeter (Kybermittari)
 
 ## Summary and checklist of the assessment process
 * Cybermeter uses a 5-step process: start the assessment, prepare, assess, plan improvements, and update the assessment later
@@ -20,7 +20,7 @@
 * It helps measure cybersecurity maturity in areas like risk management, access control, incident response, and security architecture
 * The tool calculates maturity levels (0-3) and creates reports that show strengths and areas for improvement
 
-# a) Make-belief analysis
+# a) Make-belief analysis on how to use CyberMeter
 
 The team used the Kybermittarin arviointityökalu_v2.1_20230829 assessment tool and discussed a few Cybermeter subpoints from the ACCESS domain.
 
@@ -56,7 +56,7 @@ The team then discussed ACCESS-2e.
 * ACCESS-2d: Level 2
 * ACCESS-2e: Level 2
 
-Maturity comment
+**Maturity comment**
 * The organization has basic access management in place.
 * User rights are generally controlled, but reviews and removal processes could be more consistent.
 * The team felt Level 2 was a fair rating because the processes exist and are used, but they are not yet fully managed or automated.
@@ -81,9 +81,10 @@ Maturity comment
 * The assessment is repeated every year to measure progress.
 * Management uses the report to decide what security areas need more work and resources.
 
-# c) Competition
+# c) Competition 
 
-### Alternatives to Kybermittari
+### Alternatives to CyberMeter (Kybermittari)
+
 **1. NIST Cybersecurity Framework (NIST CSF)**
 
 Benefits:
