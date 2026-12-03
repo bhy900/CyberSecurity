@@ -65,6 +65,11 @@ Cyber Crisis Simulation
 
 A half-day exercise where students respond to a cyberattack. New information arrives during the exercise and students must make decisions as the situation changes.
 
+## Why I Chose This
+
+Many courses focus on technology and tools. I would like a course that focuses more on how security decisions are made in real organizations. I think these skills are useful for future roles such as security specialist, consultant, SOC analyst, security manager, or CISO. The course would also include discussions and realistic scenarios instead of only theory.
+
+
 
 
 
