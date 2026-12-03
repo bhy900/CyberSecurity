@@ -12,55 +12,14 @@ After the course, the student can:
 
 | Week | Topic | What to do | Exercise |
 | --- | --- | --- | --- |
-| Week 1 | Real Cyber Incidents | Look at famous cyber incidents and discuss what went wrong. Focus on decisions, not technical details. | Pick one cyber incident and write a short summary of what happened and what could have been done better. |
-| Week 2 | Risk and Priorities | --- | --- |
-| Week 3 | Identity and Access | --- | --- |
-| Week 4 | Incident Response | --- | --- |
-| Week 5 | Measuring Security | --- | --- |
-| Week 6 | AI and Cybersecurity | --- | --- |
-| Week 7 | Security and Business | --- | --- |
+| 1 | Real Cyber Incidents | Look at famous cyber incidents and discuss what went wrong. Focus on decisions, not technical details. | Pick one cyber incident and write a short summary of what happened and what could have been done better. |
+| 2 | Risk and Priorities | Learn why organizations cannot fix everything at once. Discuss risk, impact, and prioritization. | Students get a list of security problems and decide which ones should be fixed first. |
+| 3 | Identity and Access | Learn about passwords, MFA, Active Directory, Entra ID, and account attacks. | Analyze a simple account compromise case and explain how it happened. |
+| 4 | Incident Response | Learn what happens when an organization discovers a cyberattack. | Roleplay a ransomware incident. Students act as different members of the response team. |
+| 5 | Measuring Security | Learn about NIST CSF, CIS Controls, and Kybermittari. Discuss how organizations measure their security level. | Review a security assessment and suggest three improvements. |
+| 6 | AI and Cybersecurity | Discuss how AI can help attackers and defenders. Look at deepfakes and AI-generated phishing. | Analyze an AI-related security case and give recommendations. |
+| 7 | Security and Business | Learn how organizations make security investments and communicate with management. | Final presentation: decide how to spend a cybersecurity budget and explain your choices. |
 
-## Week 1 Topic: Real Cyber Incidents
-
-Look at famous cyber incidents and discuss what went wrong. Focus on decisions, not technical details.
-
-Pick one cyber incident and write a short summary of what happened and what could have been done better.
-
-## Week 2 Topic: Risk and Priorities
-
-Learn why organizations cannot fix everything at once. Discuss risk, impact, and prioritization.
-
-Students get a list of security problems and decide which ones should be fixed first.
-
-## Week 3 Topic: Identity and Access
-
-Learn about passwords, MFA, Active Directory, Entra ID, and account attacks.
-
-Analyze a simple account compromise case and explain how it happened.
-
-## Week 4 Topic: Incident Response
-
-Learn what happens when an organization discovers a cyberattack.
-
-Roleplay a ransomware incident. Students act as different members of the response team.
-
-## Week 5 Topic: Measuring Security
-
-Learn about NIST CSF, CIS Controls, and Kybermittari. Discuss how organizations measure their security level.
-
-Review a security assessment and suggest three improvements.
-
-## Week 6 Topic: AI and Cybersecurity
-
-Discuss how AI can help attackers and defenders. Look at deepfakes and AI-generated phishing.
-
-Analyze an AI-related security case and give recommendations.
-
-## Week  7 Topic: Security and Business
-
-Learn how organizations make security investments and communicate with management.
-
-Final presentation: decide how to spend a cybersecurity budget and explain your choices.
 
 # Frameworks
 
