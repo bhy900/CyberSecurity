@@ -57,6 +57,13 @@ Instead of discussing frameworks or technology, they would walk through:
 
 I think students would remember that lecture much longer than a lecture about a security framework. It would show what cybersecurity looks like in the real world when things go wrong.
 
+# Sources
+
+References/Sources:
+
+Karvinen, T. Cyber Security - 2026 late autumn. URL: https://terokarvinen.com/cyber-security/. Accessed 3.12.2026
+
+
 
 
 
