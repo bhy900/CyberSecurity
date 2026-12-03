@@ -54,7 +54,9 @@ Final presentation: decide how to spend a cybersecurity budget and explain your 
 # Framwworks
 
 NIST CSF 2.0	Good overall framework for security management.
+
 CIS Controls	Practical security controls that organizations can implement.
+
 Kybermittari	Finnish maturity model that helps assess cybersecurity.
 
 
