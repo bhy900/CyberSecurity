@@ -51,13 +51,19 @@ Learn how organizations make security investments and communicate with managemen
 
 Final presentation: decide how to spend a cybersecurity budget and explain your choices.
 
-# Framwworks
+# Frameworks
 
 NIST CSF 2.0	Good overall framework for security management.
 
 CIS Controls	Practical security controls that organizations can implement.
 
 Kybermittari	Finnish maturity model that helps assess cybersecurity.
+
+# Special event
+
+Cyber Crisis Simulation
+
+A half-day exercise where students respond to a cyberattack. New information arrives during the exercise and students must make decisions as the situation changes.
 
 
 
