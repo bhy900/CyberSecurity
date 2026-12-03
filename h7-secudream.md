@@ -11,6 +11,7 @@ After the course, the student can:
 
 
 | Week | Topic | What to do | Exercise |
+| --- | --- | --- | --- |
 | Week 1 | Real Cyber Incidents | Look at famous cyber incidents and discuss what went wrong. Focus on decisions, not technical details. | Pick one cyber incident and write a short summary of what happened and what could have been done better. |
 | Week 2 | Risk and Priorities | --- | --- |
 | Week 3 | Identity and Access | --- | --- |
