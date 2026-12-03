@@ -9,3 +9,8 @@ After the course, the student can:
 * Understand how organizations handle incidents and security planning
 * Know how new technologies like AI affect cybersecurity
 
+## Week 1 Topic: Real Cyber Incidents
+
+Look at famous cyber incidents and discuss what went wrong. Focus on decisions, not technical details.
+
+Pick one cyber incident and write a short summary of what happened and what could have been done better.
